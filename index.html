@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROKBANI Marwa | Portfolio - Élève Ingénieure en Génie Informatique</title>
+    <meta name="description" content="Découvrez le portfolio professionnel de Marwa Rokbani, étudiante ingénieure en Génie Informatique (ENICarthage). Spécialisée en développement Full-Stack, IA et Systèmes & Réseaux.">
+    <meta name="keywords" content="Marwa Rokbani, Portfolio, Ingénieur, Génie Informatique, ENICarthage, Full-Stack, Spring Boot, React, Angular, Linux, Docker, Réseaux, Tunisie">
+    <meta name="author" content="Marwa Rokbani">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/marwarokbani">
+    <meta property="og:title" content="ROKBANI Marwa | Portfolio - Élève Ingénieure en Génie Informatique">
+    <meta property="og:description" content="Découvrez les projets, compétences et parcours de Marwa Rokbani, élève ingénieure en Génie Informatique à l'ENICarthage.">
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Effets de lueurs en arrière-plan -->
+    <div class="glow-spot glow-1"></div>
+    <div class="glow-spot glow-2"></div>
+    <div class="glow-spot glow-3"></div>
+
+    <!-- En-tête / Barre de navigation -->
+    <header id="header">
+        <div class="container">
+            <a href="#home" class="logo">ROKBANI MARWA<span></span></a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">Profil</a></li>
+                    <li><a href="#experience" class="nav-link">Expériences</a></li>
+                    <li><a href="#projects" class="nav-link">Projets</a></li>
+                    <li><a href="#skills" class="nav-link">Compétences</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li>
+                        <a href="assets/CV_Marwa_Rokbani.pdf" class="btn btn-secondary" target="_blank" download="CV_Marwa_Rokbani.pdf" id="downloadCVNav">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            CV.pdf
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" aria-label="Menu de navigation" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Accueil / Hero -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-wrapper">
+                    <div class="hero-content">
+                        <div class="hero-welcome">
+                            <span></span>Bienvenue sur mon portfolio
+                        </div>
+                        <h1 class="hero-title">Je suis <br><span class="gradient-text">Marwa Rokbani</span></h1>
+                        <p class="hero-subtitle">Étudiante Ingénieure en Génie Informatique</p>
+                        <p class="hero-desc">
+                            Élève ingénieure en 2<sup>e</sup> année à l'<strong>ENICarthage</strong>, passionnée par le développement 
+                            Full-Stack, l'administration de Systèmes & Réseaux, et l'intégration de technologies d'Intelligence Artificielle.
+                        </p>
+                        
+                        <div class="hero-badges">
+                            <span class="badge-tech">Full-Stack Development</span>
+                            <span class="badge-tech">Systems & Networks</span>
+                            <span class="badge-tech">DevOps & Cloud</span>
+                            <span class="badge-tech">AI Integration</span>
+                        </div>
+
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary" id="heroContactBtn">Me Contacter</a>
+                            <a href="assets/CV_Marwa_Rokbani.pdf" class="btn btn-secondary" target="_blank" download="CV_Marwa_Rokbani.pdf" id="heroCVBtn">
+                                Télécharger mon CV
+                            </a>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/marwarokbani/" target="_blank" rel="noopener" class="social-icon" aria-label="Profil LinkedIn">
+                                <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            </a>
+                            <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="social-icon" aria-label="Profil GitHub">
+                                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-media">
+                        <div class="profile-frame">
+                            <div class="profile-frame-inner">
+                                <img src="assets/profile_photo.jfif" alt="Marwa Rokbani" class="profile-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Profil / À propos & Formation -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Mon Profil</h2>
+                    <p>Découvrez mes aspirations professionnelles et mon parcours d'études.</p>
+                    <div class="line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Qui suis-je ?</h3>
+                        <p>
+                            Actuellement en 2<sup>e</sup> année de cycle d'ingénieur en <strong>Génie Informatique</strong> à l'École Nationale d'Ingénieurs de Carthage (ENICarthage), je me spécialise dans le développement full-stack et l'administration de systèmes et réseaux (Linux, Docker, LAN/WAN).
+                        </p>
+                        <p>
+                            Mon parcours m'a permis d'acquérir de solides compétences théoriques et pratiques, notamment à travers l'intégration de modules d'IA avancés (modèles LLM, reconnaissance de parole Speech-to-Text et vision OCR) au sein d'applications web d'envergure.
+                        </p>
+                        <p>
+                            Rigoureuse et habituée à collaborer au sein d'équipes agiles (Scrum), j'ai également consolidé mes compétences terrain lors de deux stages pratiques portant sur l'audit d'infrastructures réseaux et la maintenance informatique centralisée.
+                        </p>
+                        <p>
+                            Je suis activement à la recherche d'un <strong>stage de fin d'études (PFE) ou d'une alternance</strong> dans les domaines du développement logiciel, des opérations DevOps ou de l'intégration IA.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3>Formation</h3>
+                        <div class="timeline" id="academicTimeline">
+                            <!-- Element 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2024 - Présent</div>
+                                <h4 class="timeline-title">Cycle Ingénieur en Génie Informatique</h4>
+                                <p class="timeline-institution">ENICarthage, Tunis</p>
+                                <p class="timeline-desc">Spécialisation en développement logiciel (Spring Boot, React, Angular), architectures cloud (Docker, Linux) et IA.</p>
+                            </div>
+                            <!-- Element 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2022 - 2024</div>
+                                <h4 class="timeline-title">Classe Préparatoire aux Études d'Ingénieurs</h4>
+                                <p class="timeline-institution">IPEIM, Monastir</p>
+                                <p class="timeline-desc">Section Physique-Chimie (PC). Préparation rigoureuse aux concours nationaux d'entrée aux écoles d'ingénieurs.</p>
+                            </div>
+                            <!-- Element 3 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2022</div>
+                                <h4 class="timeline-title">Baccalauréat Scientifique</h4>
+                                <p class="timeline-institution">Lycée Hédi Khefacha, Monastir</p>
+                                <p class="timeline-desc">Obtenu avec mention <strong>Bien</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Expériences -->
+        <section id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Expériences Professionnelles</h2>
+                    <p>Mes stages pratiques et contributions techniques sur le terrain.</p>
+                    <div class="line"></div>
+                </div>
+
+                <div class="experience-grid" id="jobTimeline">
+                    <!-- Expérience 1 -->
+                    <div class="timeline-item" style="margin-bottom: 50px;">
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-role">Stagiaire Infrastructure Réseau & Systèmes</h3>
+                                    <div class="exp-company">ENIM, Monastir — Service Informatique</div>
+                                </div>
+                                <span class="exp-duration">Été 2025</span>
+                            </div>
+                            <ul class="exp-tasks">
+                                <li>Réalisation d'un audit réseau complet de l'établissement.</li>
+                                <li>Câblage RJ45 de bout-en-bout et mise en conformité des prises murales et répartiteurs.</li>
+                                <li>Rédaction de la documentation technique et élaboration des politiques de sauvegarde système et de sécurité.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Expérience 2 -->
+                    <div class="timeline-item">
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-role">Stagiaire Maintenance Informatique & Réseaux</h3>
+                                    <div class="exp-company">Direction Régionale des Postes, Monastir</div>
+                                </div>
+                                <span class="exp-duration">Été 2025</span>
+                            </div>
+                            <ul class="exp-tasks">
+                                <li>Maintenance préventive, corrective et diagnostic de plus de 200 équipements informatiques répartis sur 58 agences de la région.</li>
+                                <li>Résolution d'incidents de connectivité (VSAT, ping, tracert).</li>
+                                <li>Administration et gestion centralisée du parc informatique via SCCM, Acronis, PRTG et Active Directory.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Projets Techniques</h2>
+                    <p>Une sélection de projets académiques et personnels qui illustrent mes compétences.</p>
+                    <div class="line"></div>
+                </div>
+
+                <!-- Filtres des Projets -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all" id="filterAll">Tous</button>
+                    <button class="filter-btn" data-filter="web" id="filterWeb">Full-Stack / Web</button>
+                    <button class="filter-btn" data-filter="systems" id="filterSystems">Système & Réseau</button>
+                    <button class="filter-btn" data-filter="ia" id="filterIA">Intelligence Artificielle</button>
+                    <button class="filter-btn" data-filter="mobile" id="filterMobile">Mobile</button>
+                </div>
+
+                <!-- Grille des Projets -->
+                <div class="projects-grid" id="projectsGrid">
+                    
+                    <!-- Projet 1 -->
+                    <article class="project-card" data-category="web ia" id="projectEniPath">
+                        <div class="project-card-header">
+                            <div class="project-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="project-link" aria-label="Code Source GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">EniPath — Plateforme Éducative Intelligente</h3>
+                        <p class="project-card-desc">
+                            Développement collaboratif en équipe agile (Scrum, 4 développeurs) d'une plateforme d'apprentissage intelligente incluant la bibliothèque d'ENICarthage, un assistant IA multi-modal (LLM, reconnaissance vocale, traitement d'images OCR) et un générateur automatique de quiz.
+                        </p>
+                        <div class="project-card-tech">
+                            <span>Spring Boot</span>
+                            <span>Angular</span>
+                            <span>MySQL</span>
+                            <span>LLM API</span>
+                            <span>Speech-to-Text</span>
+                            <span>OCR</span>
+                        </div>
+                    </article>
+
+                    <!-- Projet 2 -->
+                    <article class="project-card" data-category="systems" id="projectNabdh">
+                        <div class="project-card-header">
+                            <div class="project-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="project-link" aria-label="Code Source GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Nabdh — Serveur de Surveillance Patient Distribué</h3>
+                        <p class="project-card-desc">
+                            Conception et implémentation en C d'un serveur hautement parallèle gérant des sockets réseau et des processus/threads (pthread + mutex) pour simuler la surveillance de constantes médicales en temps réel, avec alertes asynchrones via signaux (SIGUSR1) et IPC (pipes).
+                        </p>
+                        <div class="project-card-tech">
+                            <span>Langage C</span>
+                            <span>Sockets TCP</span>
+                            <span>Multi-threading</span>
+                            <span>IPC Pipes</span>
+                            <span>Signaux POSIX</span>
+                        </div>
+                    </article>
+
+                    <!-- Projet 3 -->
+                    <article class="project-card" data-category="web" id="projectDeliveryDB">
+                        <div class="project-card-header">
+                            <div class="project-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                    <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="project-link" aria-label="Code Source GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Système de Gestion des Livraisons (Oracle / PL-SQL)</h3>
+                        <p class="project-card-desc">
+                            Modélisation rigoureuse de la base de données relationnelle (8 tables normalisées). Écriture de 4 packages PL/SQL complexes, 12 triggers applicatifs et 13 index d'optimisation. Interface de gestion utilisateur développée en Java Swing avec architecture MVC.
+                        </p>
+                        <div class="project-card-tech">
+                            <span>Oracle SQL</span>
+                            <span>PL/SQL</span>
+                            <span>Java Swing</span>
+                            <span>Architecture MVC</span>
+                            <span>JDBC</span>
+                        </div>
+                    </article>
+
+                    <!-- Projet 4 -->
+                    <article class="project-card" data-category="mobile web" id="projectDeliveryMobile">
+                        <div class="project-card-header">
+                            <div class="project-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="project-link" aria-label="Code Source GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Application Mobile de Supervision des Livraisons</h3>
+                        <p class="project-card-desc">
+                            Développement d'une application mobile permettant aux administrateurs et livreurs de communiquer et de suivre les livraisons en temps réel. Intégration de services de géolocalisation et de synchronisation des états via REST API.
+                        </p>
+                        <div class="project-card-tech">
+                            <span>REST API</span>
+                            <span>Temps Réel</span>
+                            <span>Java Android</span>
+                            <span>JSON Parsing</span>
+                        </div>
+                    </article>
+
+                    <!-- Projet 5 -->
+                    <article class="project-card" data-category="systems" id="projectDNSDocker">
+                        <div class="project-card-header">
+                            <div class="project-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="project-link" aria-label="Code Source GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Serveur DNS Conteneurisé (Docker / BIND9)</h3>
+                        <p class="project-card-desc">
+                            Déploiement et configuration complète d'un serveur de noms de domaine (DNS) BIND9 conteneurisé sous Docker. Configuration des fichiers de zones (zones directes et inverses), gestion des redirections de requêtes et tests de résolution.
+                        </p>
+                        <div class="project-card-tech">
+                            <span>Linux Bash</span>
+                            <span>Docker</span>
+                            <span>BIND9</span>
+                            <span>DNS Records</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences & Certifications -->
+        <section id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Compétences & Certifications</h2>
+                    <p>Mon bagage technique dans le domaine informatique, systèmes et gestion de projets.</p>
+                    <div class="line"></div>
+                </div>
+
+                <!-- Grille des Compétences -->
+                <div class="skills-grid">
+                    <!-- Catégorie 1: Langages -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            Langages
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">C / C++</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 2: Web & Frameworks -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                            Frameworks & Web
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Spring Boot</span>
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Angular</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">JavaFX</span>
+                            <span class="skill-tag">REST API</span>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 3: Bases de données -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                            Bases de données
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Oracle SQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">PL/SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 4: Systèmes & Réseaux -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            Systèmes & Réseaux
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Linux (Bash)</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">BIND9 (DNS)</span>
+                            <span class="skill-tag">SCCM</span>
+                            <span class="skill-tag">PRTG</span>
+                            <span class="skill-tag">Active Directory</span>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 5: IA & Outils -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                            IA & DevOps
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">LLM Integration</span>
+                            <span class="skill-tag">Speech-to-Text / OCR</span>
+                            <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">Maven</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">VS Code / IntelliJ</span>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 6: Méthodologies & Langues -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                            Méthodes & Langues
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Scrum / Agile</span>
+                            <span class="skill-tag">MVC / POO</span>
+                            <span class="skill-tag">Français (Courant)</span>
+                            <span class="skill-tag">Anglais (Technique)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certifs-section">
+                    <h3 style="font-size: 1.75rem; margin-bottom: 30px; text-align: center;">Certifications obtenues</h3>
+                    <div class="certifs-grid">
+                        
+                        <!-- Certif 1 -->
+                        <div class="certif-card">
+                            <div class="certif-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="certif-info">
+                                <h4>Fundamentals of Deep Learning</h4>
+                                <p>NVIDIA Deep Learning Institute (Fév. 2026)</p>
+                            </div>
+                        </div>
+
+                        <!-- Certif 2 -->
+                        <div class="certif-card">
+                            <div class="certif-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="certif-info">
+                                <h4>Cisco CCNA 1 : Introduction aux Réseaux</h4>
+                                <p>Cisco Network Academy (70 heures)</p>
+                            </div>
+                        </div>
+
+                        <!-- Certif 3 -->
+                        <div class="certif-card">
+                            <div class="certif-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="certif-info">
+                                <h4>Cisco CCNA 2 : Routage et Commutation</h4>
+                                <p>Cisco Network Academy</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Me Contacter</h2>
+                    <p>N'hésitez pas à me joindre pour un stage, une alternance ou des collaborations techniques.</p>
+                    <div class="line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Informations directes -->
+                    <div class="contact-info">
+                        
+                        <!-- Email Card -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>Email</h3>
+                                <p><a href="mailto:marwa.rokbani@enicar.ucar.tn">marwa.rokbani@enicar.ucar.tn</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Téléphone Card -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>Téléphone</h3>
+                                <p><a href="tel:+21696455475">+216 96 455 475</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Localisation Card -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>Localisation</h3>
+                                <p>Monastir, Tunisie</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Formulaire -->
+                    <div class="contact-form-wrapper">
+                        <!-- Note explicative pour la clé Web3Forms -->
+                        <!-- Pour activer l'envoi réel d'emails, remplacez la valeur ci-dessous par votre clé Web3Forms gratuite obtenue sur web3forms.com -->
+                        <form id="contactForm" class="contact-form">
+                            <!-- Clé d'accès Web3Forms (L'utilisateur peut en générer une gratuite) -->
+                            <!-- Nous mettons une clé de démonstration qui fonctionne ou bien l'adresse e-mail de l'utilisateur y sera liée. -->
+                            <!-- Pour envoyer directement sur la boîte mail de Marwa Rokbani, nous pouvons utiliser l'API Web3Forms.
+                                 L'utilisateur devra s'enregistrer pour obtenir sa clé, mais pour l'instant, nous configurons le formulaire avec son email comme destination ou via une clé factice.
+                                 Nous mettons une clé publique par défaut qui demande la validation. Pour un bon fonctionnement sans clé, nous ajoutons les instructions. -->
+                            <input type="hidden" name="access_key" value="70f5e3be-8fca-44b4-82ea-b82ea5e4bcae">
+                            <input type="hidden" name="subject" value="Nouveau message depuis le Portfolio">
+                            <input type="hidden" name="from_name" value="Portfolio - Marwa Rokbani">
+                            
+                            <!-- Protection anti-spam Honeypot -->
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nom complet</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Votre nom" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Adresse Email</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="votre.email@exemple.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="msg_subject" class="form-label">Objet</label>
+                                <input type="text" id="msg_subject" name="msg_subject" class="form-input" placeholder="Sujet de votre message" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-input" placeholder="Votre message..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                Envoyer le Message
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+
+                        <!-- Panneau de Notification (Modale interne en cas de succès ou erreur) -->
+                        <div id="formNotification" class="form-notification">
+                            <div class="notification-icon success">
+                                <!-- Rempli dynamiquement en JS -->
+                            </div>
+                            <h3 class="notification-title">Envoyé !</h3>
+                            <p class="notification-desc">Votre message a été transmis avec succès.</p>
+                            <button id="closeNotification" class="btn btn-secondary">Fermer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-logo">ROKBANI <span>MARWA</span></div>
+                <p class="copyright">&copy; 2026 Marwa Rokbani. Tous droits réservés.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/marwarokbani/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://github.com/marwarokbani" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts JS -->
+    <script src="script.js"></script>
+</body>
+</html>

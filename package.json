@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-marwa-rokbani",
+  "version": "1.0.0",
+  "description": "Portfolio professionnel de Marwa Rokbani - Élève Ingénieure en Génie Informatique",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "portfolio",
+    "vite",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Marwa Rokbani",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
