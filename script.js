@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- Formulaire de Contact AJAX via Web3Forms ---
+    // --- Formulaire de Contact : envoi par e-mail via FormSubmit ---
     const contactForm = document.getElementById('contactForm');
     const formNotification = document.getElementById('formNotification');
     const notificationIcon = formNotification.querySelector('.notification-icon');
@@ -95,11 +95,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Récupérer les données du formulaire
             const formData = new FormData(contactForm);
-            
-            // Si l'utilisateur n'a pas encore configuré de clé d'accès Web3Forms, on le guide
-            // Note: Nous utilisons une clé d'accès factice par défaut.
-            const accessKey = formData.get('access_key');
-            
+
+            // Champ piège rempli : c'est un robot, on ignore silencieusement
+            if (formData.get('_honey')) return;
+
             // Validation client rapide
             const email = formData.get('email');
             const message = formData.get('message');
@@ -119,14 +118,27 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.disabled = true;
             submitBtn.innerHTML = 'Envoi en cours... <span class="spinner"></span>';
 
-            // Effectuer l'appel AJAX vers Web3Forms
-            fetch('https://api.web3forms.com/submit', {
+            // Contenu de l'e-mail reçu : nom, adresse, objet et message du visiteur
+            const payload = {
+                'Nom': formData.get('name'),
+                'Email': email,
+                'Objet': formData.get('msg_subject'),
+                'Message': message,
+                email: email,                 // permet de répondre directement au visiteur
+                _subject: `Portfolio — ${formData.get('msg_subject')} (de ${formData.get('name')})`,
+                _template: 'table',
+                _captcha: 'false'
+            };
+
+            // Envoi vers FormSubmit, qui transmet le message par e-mail
+            fetch(`https://formsubmit.co/ajax/${contactForm.dataset.recipient}`, {
                 method: 'POST',
-                body: formData
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(payload)
             })
             .then(async (response) => {
-                let json = await response.json();
-                if (response.status == 200) {
+                let json = await response.json().catch(() => ({}));
+                if (response.ok && String(json.success) === 'true') {
                     // Succès de l'envoi
                     showNotification(
                         'success',
@@ -191,6 +203,52 @@ document.addEventListener('DOMContentLoaded', () => {
             formNotification.classList.remove('show');
         });
     }
+
+    // --- Visionneuse d'images (captures de projets et certificats) ---
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const prevBtn = lightbox.querySelector('.lightbox-nav.prev');
+    const nextBtn = lightbox.querySelector('.lightbox-nav.next');
+    let gallery = [];
+    let galleryIndex = 0;
+
+    const showImage = (index) => {
+        galleryIndex = (index + gallery.length) % gallery.length;
+        const img = gallery[galleryIndex];
+        lightboxImage.src = img.src;
+        lightboxImage.alt = img.alt;
+        lightboxCaption.textContent = img.dataset.caption || img.alt;
+        prevBtn.hidden = nextBtn.hidden = gallery.length < 2;
+    };
+
+    const openLightbox = (img) => {
+        gallery = Array.from(document.querySelectorAll(`[data-lightbox="${img.dataset.lightbox}"]`));
+        showImage(gallery.indexOf(img));
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('overflow-hidden');
+    };
+
+    const closeLightbox = () => {
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('overflow-hidden');
+    };
+
+    document.querySelectorAll('[data-lightbox]').forEach(img => {
+        img.addEventListener('click', () => openLightbox(img));
+    });
+    prevBtn.addEventListener('click', () => showImage(galleryIndex - 1));
+    nextBtn.addEventListener('click', () => showImage(galleryIndex + 1));
+    lightbox.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft' && gallery.length > 1) showImage(galleryIndex - 1);
+        if (e.key === 'ArrowRight' && gallery.length > 1) showImage(galleryIndex + 1);
+    });
 
     // --- Animation au Défilement (Intersection Observer pour Micro-Animations) ---
     const animatedElements = document.querySelectorAll('.timeline-item, .project-card, .skills-category, .contact-info-card, .contact-form-wrapper');

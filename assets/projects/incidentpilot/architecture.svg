@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <rect width="800" height="500" rx="18" fill="#0b1120"/>
+  <text x="400" y="42" text-anchor="middle" fill="#f3f4f6" font-size="22" font-weight="700">IncidentPilot — architecture</text>
+
+  <!-- Sources -->
+  <g font-size="15" fill="#f3f4f6">
+    <rect x="30" y="90" width="170" height="56" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="115" y="124" text-anchor="middle">Logs</text>
+    <rect x="30" y="166" width="170" height="56" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="115" y="200" text-anchor="middle">Métriques</text>
+    <rect x="30" y="242" width="170" height="56" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="115" y="276" text-anchor="middle">Commits récents</text>
+  </g>
+  <text x="115" y="76" text-anchor="middle" fill="#9ca3af" font-size="13">Outils de l'agent</text>
+
+  <!-- Agent -->
+  <rect x="290" y="130" width="220" height="130" rx="16" fill="url(#g)"/>
+  <text x="400" y="180" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">Agent IA</text>
+  <text x="400" y="206" text-anchor="middle" fill="#fff" font-size="14">raisonne · planifie</text>
+  <text x="400" y="228" text-anchor="middle" fill="#fff" font-size="14">appelle ses outils</text>
+
+  <!-- arrows sources -> agent -->
+  <path d="M200 118 L288 165" stroke="#9ca3af" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M200 194 L288 195" stroke="#9ca3af" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M200 270 L288 225" stroke="#9ca3af" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Output -->
+  <rect x="600" y="140" width="180" height="110" rx="12" fill="#111827" stroke="#f43f5e"/>
+  <text x="690" y="182" text-anchor="middle" fill="#f3f4f6" font-size="15" font-weight="600">Diagnostic</text>
+  <text x="690" y="206" text-anchor="middle" fill="#9ca3af" font-size="13">cause racine</text>
+  <text x="690" y="226" text-anchor="middle" fill="#9ca3af" font-size="13">+ correctif proposé</text>
+  <path d="M510 195 L598 195" stroke="#9ca3af" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- RAG knowledge base -->
+  <rect x="250" y="340" width="300" height="120" rx="14" fill="#111827" stroke="#06b6d4"/>
+  <text x="400" y="372" text-anchor="middle" fill="#f3f4f6" font-size="16" font-weight="600">Base de connaissances (RAG)</text>
+  <text x="400" y="398" text-anchor="middle" fill="#9ca3af" font-size="13">runbooks · incidents passés · documentation</text>
+  <text x="400" y="420" text-anchor="middle" fill="#9ca3af" font-size="13">découpage → embeddings → base vectorielle</text>
+  <path d="M385 262 L385 338" stroke="#06b6d4" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M415 338 L415 262" stroke="#06b6d4" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="330" y="305" text-anchor="end" fill="#06b6d4" font-size="12">question</text>
+  <text x="425" y="305" fill="#06b6d4" font-size="12">passages pertinents</text>
+
+  <!-- Learning loop -->
+  <path d="M690 252 C690 400, 600 400, 552 400" stroke="#f43f5e" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#arrow)"/>
+  <text x="700" y="340" fill="#f43f5e" font-size="12">rapport d'incident</text>
+  <text x="700" y="356" fill="#f43f5e" font-size="12">ajouté à la base</text>
+</svg>

@@ -4,20 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ROKBANI Marwa | Portfolio - Élève Ingénieure en Génie Informatique</title>
-    <meta name="description" content="Découvrez le portfolio professionnel de Marwa Rokbani, étudiante ingénieure en Génie Informatique (ENICarthage). Spécialisée en développement Full-Stack, IA et Systèmes & Réseaux.">
-    <meta name="keywords" content="Marwa Rokbani, Portfolio, Ingénieur, Génie Informatique, ENICarthage, Full-Stack, Spring Boot, React, Angular, Linux, Docker, Réseaux, Tunisie">
+    <meta name="description" content="Portfolio de Marwa Rokbani, élève ingénieure en Génie Informatique (ENICarthage) : IA générative, agents LLM, RAG, développement full-stack et DevOps.">
+    <meta name="keywords" content="Marwa Rokbani, Portfolio, Ingénieur, Génie Informatique, ENICarthage, IA générative, Agents IA, RAG, LLM, Full-Stack, Spring Boot, React, FastAPI, Docker, PFE, Tunisie">
     <meta name="author" content="Marwa Rokbani">
-    
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://github.com/marwarokbani">
+    <meta property="og:url" content="https://marwarokbani.github.io/portfolio/">
+    <meta property="og:image" content="https://marwarokbani.github.io/portfolio/assets/projects/hirehub/22-candidate-cv-match.jpg">
     <meta property="og:title" content="ROKBANI Marwa | Portfolio - Élève Ingénieure en Génie Informatique">
     <meta property="og:description" content="Découvrez les projets, compétences et parcours de Marwa Rokbani, élève ingénieure en Génie Informatique à l'ENICarthage.">
     
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%238b5cf6%27/%3E%3Cstop offset=%271%27 stop-color=%27%2306b6d4%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27url(%23g)%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2732%27 fill=%27white%27 text-anchor=%27middle%27%3EMR%3C/text%3E%3C/svg%3E">
+
     <!-- Styles CSS -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="modern.css">
 </head>
 <body>
+
+    <!-- Barre de progression de lecture, halo qui suit la souris, grain -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
     <!-- Effets de lueurs en arrière-plan -->
     <div class="glow-spot glow-1"></div>
@@ -64,21 +73,25 @@
             <div class="container">
                 <div class="hero-wrapper">
                     <div class="hero-content">
-                        <div class="hero-welcome">
-                            <span></span>Bienvenue sur mon portfolio
+                        <div class="status-pill">
+                            <span class="status-dot"></span>Disponible pour un PFE 2026-2027
                         </div>
                         <h1 class="hero-title">Je suis <br><span class="gradient-text">Marwa Rokbani</span></h1>
-                        <p class="hero-subtitle">Étudiante Ingénieure en Génie Informatique</p>
-                        <p class="hero-desc">
-                            Élève ingénieure en 2<sup>e</sup> année à l'<strong>ENICarthage</strong>, passionnée par le développement 
-                            Full-Stack, l'administration de Systèmes & Réseaux, et l'intégration de technologies d'Intelligence Artificielle.
+                        <p class="hero-subtitle">
+                            Élève ingénieure · je construis
+                            <span class="typed-wrap"><span class="typed" data-words="des agents IA autonomes|des systèmes RAG|des applications full-stack|des pipelines DevOps fiables">des agents IA autonomes</span><span class="caret" aria-hidden="true"></span></span>
                         </p>
-                        
+                        <p class="hero-desc">
+                            Élève ingénieure en 3<sup>e</sup> année à l'<strong>ENICarthage</strong>. Je conçois des applications qui relient
+                            <strong>modèles de langage, RAG et services back-end</strong>, livrées avec Docker, des tests automatisés et l'intégration continue.
+                            Je recherche un <strong>stage de fin d'études (PFE) 2026-2027</strong> en IA.
+                        </p>
+
                         <div class="hero-badges">
-                            <span class="badge-tech">Full-Stack Development</span>
-                            <span class="badge-tech">Systems & Networks</span>
+                            <span class="badge-tech">Agents IA & RAG</span>
+                            <span class="badge-tech">Full-Stack</span>
                             <span class="badge-tech">DevOps & Cloud</span>
-                            <span class="badge-tech">AI Integration</span>
+                            <span class="badge-tech">3 stages validés</span>
                         </div>
 
                         <div class="hero-actions">
@@ -86,6 +99,13 @@
                             <a href="assets/CV_Marwa_Rokbani.pdf" class="btn btn-secondary" target="_blank" download="CV_Marwa_Rokbani.pdf" id="heroCVBtn">
                                 Télécharger mon CV
                             </a>
+                        </div>
+
+                        <div class="hero-stats">
+                            <div class="stat"><span class="stat-num" data-count="3">3</span><span class="stat-label">stages validés</span></div>
+                            <div class="stat"><span class="stat-num" data-count="549">549</span><span class="stat-label">tests automatisés (HireHub)</span></div>
+                            <div class="stat"><span class="stat-num" data-count="10">10</span><span class="stat-label">invitations RIWA livrées</span></div>
+                            <div class="stat"><span class="stat-num" data-count="4">4</span><span class="stat-label">certifications</span></div>
                         </div>
 
                         <div class="social-links">
@@ -99,6 +119,10 @@
                     </div>
                     
                     <div class="hero-media">
+                        <span class="float-chip chip-1">🤖 Agents IA</span>
+                        <span class="float-chip chip-2">🐍 Python · FastAPI</span>
+                        <span class="float-chip chip-3">🐳 Docker</span>
+                        <span class="float-chip chip-4">☕ Spring Boot</span>
                         <div class="profile-frame">
                             <div class="profile-frame-inner">
                                 <img src="assets/profile_photo.jfif" alt="Marwa Rokbani" class="profile-image">
@@ -107,7 +131,17 @@
                     </div>
                 </div>
             </div>
+            <a href="#about" class="scroll-cue" aria-label="Défiler vers le profil"><span></span></a>
         </section>
+
+        <!-- Bandeau défilant des technologies -->
+        <div class="tech-marquee" aria-label="Technologies utilisées">
+            <div class="marquee-track">
+                <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Ollama</span><span>RAG</span><span>sentence-transformers</span>
+                <span>ChromaDB</span><span>Spring Boot</span><span>React</span><span>Angular</span><span>Docker</span><span>GitHub Actions</span>
+                <span>AWS</span><span>MySQL</span><span>PostgreSQL</span><span>Playwright</span><span>Linux</span>
+            </div>
+        </div>
 
         <!-- Section Profil / À propos & Formation -->
         <section id="about">
@@ -122,16 +156,16 @@
                     <div class="about-text">
                         <h3>Qui suis-je ?</h3>
                         <p>
-                            Actuellement en 2<sup>e</sup> année de cycle d'ingénieur en <strong>Génie Informatique</strong> à l'École Nationale d'Ingénieurs de Carthage (ENICarthage), je me spécialise dans le développement full-stack et l'administration de systèmes et réseaux (Linux, Docker, LAN/WAN).
+                            Élève en 3<sup>e</sup> année du cycle d'ingénieur en <strong>Génie Informatique</strong> à l'École Nationale d'Ingénieurs de Carthage (ENICarthage), je me spécialise dans l'<strong>IA générative appliquée</strong> : modèles de langage, RAG et agents IA.
                         </p>
                         <p>
-                            Mon parcours m'a permis d'acquérir de solides compétences théoriques et pratiques, notamment à travers l'intégration de modules d'IA avancés (modèles LLM, reconnaissance de parole Speech-to-Text et vision OCR) au sein d'applications web d'envergure.
+                            Lors de mon stage chez <strong>Proxym-IT</strong>, j'ai conçu et développé HireHub, une plateforme de recrutement avec un service d'IA en Python qui analyse les CV et calcule un score de compatibilité explicable. J'y ai appliqué une règle qui me tient à cœur : une IA ne doit jamais inventer un résultat.
                         </p>
                         <p>
-                            Rigoureuse et habituée à collaborer au sein d'équipes agiles (Scrum), j'ai également consolidé mes compétences terrain lors de deux stages pratiques portant sur l'audit d'infrastructures réseaux et la maintenance informatique centralisée.
+                            Je m'appuie sur une solide base full-stack (Spring Boot, React, Angular, FastAPI) et DevOps (Docker, intégration continue, tests automatisés), ainsi que sur deux stages en systèmes et réseaux. J'ai l'habitude de travailler en équipe agile (Scrum).
                         </p>
                         <p>
-                            Je suis activement à la recherche d'un <strong>stage de fin d'études (PFE) ou d'une alternance</strong> dans les domaines du développement logiciel, des opérations DevOps ou de l'intégration IA.
+                            Je recherche un <strong>stage de fin d'études (PFE) 2026-2027</strong> sur les agents IA, le RAG ou les plateformes d'ingénierie augmentées par l'IA.
                         </p>
                     </div>
 
@@ -141,10 +175,10 @@
                             <!-- Element 1 -->
                             <div class="timeline-item">
                                 <div class="timeline-dot"></div>
-                                <div class="timeline-date">2024 - Présent</div>
+                                <div class="timeline-date">2024 - 2027</div>
                                 <h4 class="timeline-title">Cycle Ingénieur en Génie Informatique</h4>
                                 <p class="timeline-institution">ENICarthage, Tunis</p>
-                                <p class="timeline-desc">Spécialisation en développement logiciel (Spring Boot, React, Angular), architectures cloud (Docker, Linux) et IA.</p>
+                                <p class="timeline-desc">Développement logiciel (Spring Boot, React, Angular), DevOps et cloud (Docker, Linux, AWS) et intelligence artificielle.</p>
                             </div>
                             <!-- Element 2 -->
                             <div class="timeline-item">
@@ -178,6 +212,26 @@
                 </div>
 
                 <div class="experience-grid" id="jobTimeline">
+                    <!-- Expérience : Proxym-IT -->
+                    <div class="timeline-item" style="margin-bottom: 50px;">
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-role">Stagiaire Développeuse Full-Stack & IA</h3>
+                                    <div class="exp-company">Proxym-IT, Sousse — Projet HireHub</div>
+                                </div>
+                                <span class="exp-duration">Juil. – Août 2026</span>
+                            </div>
+                            <ul class="exp-tasks">
+                                <li>Conception et développement de bout en bout d'une plateforme de recrutement à 3 services : interface React, API REST Spring Boot et service d'IA FastAPI.</li>
+                                <li>Service d'IA en Python : extraction du texte des CV, score de compatibilité CV / offre explicable sur 5 critères pondérés, similarité sémantique multilingue (sentence-transformers).</li>
+                                <li>Rédaction assistée par un LLM local (Ollama) avec des garde-fous contre les informations inventées ; import du profil entreprise par scraping, protégé contre les attaques SSRF.</li>
+                                <li>Sécurité (JWT en cookie HttpOnly, CSRF, limitation de débit), conteneurisation Docker Compose, 549 tests automatisés et intégration continue GitHub Actions.</li>
+                            </ul>
+                            <a href="#projectHireHub" class="exp-link">Voir le projet et les captures →</a>
+                        </div>
+                    </div>
+
                     <!-- Expérience 1 -->
                     <div class="timeline-item" style="margin-bottom: 50px;">
                         <div class="exp-card">
@@ -237,7 +291,107 @@
 
                 <!-- Grille des Projets -->
                 <div class="projects-grid" id="projectsGrid">
-                    
+
+                    <!-- Projet : HireHub (stage Proxym-IT) -->
+                    <article class="project-card featured" data-category="web ia" id="projectHireHub">
+                        <div class="project-media">
+                            <img src="assets/projects/hirehub/22-candidate-cv-match.jpg" alt="HireHub : score de compatibilité entre un CV et une offre" loading="lazy"
+                                 data-lightbox="hirehub" data-caption="Score de compatibilité CV / offre, détaillé par catégorie">
+                            <span class="project-badge">Stage · Proxym-IT</span>
+                        </div>
+                        <div class="project-thumbs">
+                            <img src="assets/projects/hirehub/10-recruiter-overview.jpg" alt="Vue d'ensemble du recruteur" loading="lazy" data-lightbox="hirehub" data-caption="Vue d'ensemble du recruteur">
+                            <img src="assets/projects/hirehub/14-recruiter-evaluation.jpg" alt="Évaluation d'un candidat" loading="lazy" data-lightbox="hirehub" data-caption="Évaluation d'un candidat">
+                            <img src="assets/projects/hirehub/15-recruiter-statistics.jpg" alt="Statistiques du recruteur" loading="lazy" data-lightbox="hirehub" data-caption="Statistiques calculées à partir des données réelles">
+                            <img src="assets/projects/hirehub/16-recruiter-company-profile.jpg" alt="Profil entreprise importé depuis le site web" loading="lazy" data-lightbox="hirehub" data-caption="Profil entreprise importé automatiquement depuis son site web">
+                            <img src="assets/projects/hirehub/21-candidate-offers.jpg" alt="Recherche d'offres" loading="lazy" data-lightbox="hirehub" data-caption="Recherche d'offres côté candidat">
+                            <img src="assets/projects/hirehub/30-phone-candidate-overview.jpg" alt="Version mobile" loading="lazy" data-lightbox="hirehub" data-caption="Interface adaptée au téléphone (390 px)">
+                        </div>
+                        <h3 class="project-card-title">HireHub — Plateforme de recrutement avec analyse de CV par IA</h3>
+                        <p class="project-card-desc">
+                            Plateforme complète pour recruteurs et candidats : publication d'offres, suivi et évaluation des candidatures, statistiques.
+                            Un service d'IA en Python extrait le texte des CV et calcule un <strong>score de compatibilité explicable</strong> (compétences, expérience,
+                            pertinence sémantique, formation, langues). Si l'analyse échoue, aucun score n'est inventé.
+                            <strong>549 tests automatisés</strong>, intégration continue et déploiement Docker Compose.
+                        </p>
+                        <div class="project-card-tech">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>sentence-transformers</span>
+                            <span>Ollama</span>
+                            <span>Spring Boot</span>
+                            <span>React</span>
+                            <span>MySQL</span>
+                            <span>Docker</span>
+                            <span>GitHub Actions</span>
+                        </div>
+                    </article>
+
+                    <!-- Projet : IncidentPilot (en cours) -->
+                    <article class="project-card" data-category="ia systems" id="projectIncidentPilot">
+                        <div class="project-media">
+                            <img src="assets/projects/incidentpilot/architecture.svg" alt="Architecture d'IncidentPilot : agent IA, outils et base de connaissances RAG" loading="lazy"
+                                 data-lightbox="incidentpilot" data-caption="Architecture : l'agent appelle ses outils (logs, métriques, commits) et interroge la base de connaissances RAG">
+                            <span class="project-badge in-progress">En cours</span>
+                        </div>
+                        <h3 class="project-card-title">IncidentPilot — Agent IA de diagnostic d'incidents</h3>
+                        <p class="project-card-desc">
+                            Un agent IA qui diagnostique les pannes d'une application en production : il analyse les logs, les métriques et les commits récents,
+                            puis propose la <strong>cause racine</strong> et un correctif. Un outil <strong>RAG</strong> lui donne accès aux runbooks et aux incidents passés.
+                            Chaque incident résolu enrichit la base : l'agent apprend de ses incidents, et l'apport est mesuré sur des scénarios annotés.
+                        </p>
+                        <div class="project-card-tech">
+                            <span>Python</span>
+                            <span>LangGraph</span>
+                            <span>Ollama</span>
+                            <span>RAG</span>
+                            <span>ChromaDB</span>
+                            <span>FastAPI</span>
+                            <span>Docker</span>
+                        </div>
+                    </article>
+
+                    <!-- Projet : RIWA (projet entrepreneurial) -->
+                    <article class="project-card featured" data-category="web" id="projectRiwa">
+                        <div class="project-media">
+                            <img src="assets/projects/riwa/riwa-logo.jpg" alt="Logo RIWA — Invitations digitales" loading="lazy"
+                                 data-lightbox="riwa" data-caption="RIWA — Invitations digitales">
+                            <span class="project-badge">Projet entrepreneurial · 10 invitations en 5 semaines</span>
+                        </div>
+                        <div class="project-card-header" style="margin-bottom: 12px;">
+                            <h3 class="project-card-title" style="margin-bottom: 0;">RIWA — Invitations de mariage digitales</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/marwarokbani/RIWA" target="_blank" rel="noopener" class="project-link" aria-label="Code source de RIWA sur GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card-desc">
+                            <p>
+                                Tout a commencé par un cadeau. Ma cousine se mariait, et j'ai voulu lui offrir son invitation sous la forme d'une
+                                <strong>expérience digitale</strong> que les invités ouvrent, vivent et partagent. Le jour du mariage, je les ai vus ouvrir le lien,
+                                sourire et le transférer à leurs proches : RIWA est né ce jour-là.
+                            </p>
+                            <p>
+                                Depuis, <strong>10 invitations digitales en 5 semaines</strong>, chacune construite autour de l'histoire d'un couple, avec de nouvelles fonctionnalités :
+                            </p>
+                            <ul class="project-features">
+                                <li><strong>Musique d'ouverture</strong> : une chanson démarre dès l'ouverture de l'invitation et donne le ton avant le premier mot.</li>
+                                <li><strong>RSVP intégré</strong> : les mariés suivent les confirmations en temps réel, sans appels téléphoniques.</li>
+                                <li><strong>Album partagé</strong> : les invités déposent leurs propres photos pendant et après le mariage, ces moments que le photographe officiel ne capte jamais.</li>
+                            </ul>
+                            <p>Ce ne sont plus seulement les mariés qui envoient une invitation : les invités participent à la construction du souvenir.</p>
+                        </div>
+                        <div class="project-card-tech">
+                            <span>Développement web</span>
+                            <span>RSVP en temps réel</span>
+                            <span>Upload de photos</span>
+                            <span>Audio</span>
+                            <span>Responsive mobile</span>
+                        </div>
+                        <a href="#contact" class="exp-link">Vous préparez un mariage ? Écrivez-moi →</a>
+                    </article>
+
                     <!-- Projet 1 -->
                     <article class="project-card" data-category="web ia" id="projectEniPath">
                         <div class="project-card-header">
@@ -417,6 +571,7 @@
                         </h3>
                         <div class="skills-list">
                             <span class="skill-tag">Spring Boot</span>
+                            <span class="skill-tag">FastAPI</span>
                             <span class="skill-tag">React.js</span>
                             <span class="skill-tag">Angular</span>
                             <span class="skill-tag">Node.js</span>
@@ -432,9 +587,11 @@
                             Bases de données
                         </h3>
                         <div class="skills-list">
-                            <span class="skill-tag">Oracle SQL</span>
                             <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Oracle SQL</span>
                             <span class="skill-tag">PL/SQL</span>
+                            <span class="skill-tag">ChromaDB (vectorielle)</span>
                         </div>
                     </div>
 
@@ -442,11 +599,12 @@
                     <div class="skills-category">
                         <h3>
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
-                            Systèmes & Réseaux
+                            Systèmes, Réseaux & Cloud
                         </h3>
                         <div class="skills-list">
                             <span class="skill-tag">Linux (Bash)</span>
-                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Docker / Compose</span>
+                            <span class="skill-tag">AWS (Cloud Foundations)</span>
                             <span class="skill-tag">BIND9 (DNS)</span>
                             <span class="skill-tag">SCCM</span>
                             <span class="skill-tag">PRTG</span>
@@ -458,14 +616,32 @@
                     <div class="skills-category">
                         <h3>
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
-                            IA & DevOps
+                            IA & LLM
                         </h3>
                         <div class="skills-list">
-                            <span class="skill-tag">LLM Integration</span>
+                            <span class="skill-tag">Agents IA & outils</span>
+                            <span class="skill-tag">RAG</span>
+                            <span class="skill-tag">Embeddings (sentence-transformers)</span>
+                            <span class="skill-tag">LLM locaux (Ollama)</span>
+                            <span class="skill-tag">Garde-fous LLM</span>
                             <span class="skill-tag">Speech-to-Text / OCR</span>
+                            <span class="skill-tag">Deep Learning</span>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie : DevOps & Qualité -->
+                    <div class="skills-category">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                            DevOps & Qualité
+                        </h3>
+                        <div class="skills-list">
                             <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">GitHub Actions (CI)</span>
+                            <span class="skill-tag">JUnit / Testcontainers</span>
+                            <span class="skill-tag">pytest</span>
+                            <span class="skill-tag">Playwright</span>
                             <span class="skill-tag">Maven</span>
-                            <span class="skill-tag">Figma</span>
                             <span class="skill-tag">VS Code / IntelliJ</span>
                         </div>
                     </div>
@@ -479,6 +655,9 @@
                         <div class="skills-list">
                             <span class="skill-tag">Scrum / Agile</span>
                             <span class="skill-tag">MVC / POO</span>
+                            <span class="skill-tag">UML</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Arabe (Natale)</span>
                             <span class="skill-tag">Français (Courant)</span>
                             <span class="skill-tag">Anglais (Technique)</span>
                         </div>
@@ -489,43 +668,46 @@
                 <div class="certifs-section">
                     <h3 style="font-size: 1.75rem; margin-bottom: 30px; text-align: center;">Certifications obtenues</h3>
                     <div class="certifs-grid">
-                        
-                        <!-- Certif 1 -->
-                        <div class="certif-card">
-                            <div class="certif-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                </svg>
-                            </div>
+
+                        <!-- Certif : AWS Academy -->
+                        <div class="certif-card has-image">
+                            <img src="assets/certifs/aws-cloud-foundations.jpg" alt="Certificat AWS Academy Cloud Foundations" class="certif-thumb" loading="lazy"
+                                 data-lightbox="certifs" data-caption="AWS Academy Graduate — Cloud Foundations (20 heures, nov. 2026)">
                             <div class="certif-info">
-                                <h4>Fundamentals of Deep Learning</h4>
+                                <h4>AWS Academy — Cloud Foundations</h4>
+                                <p>Amazon Web Services (Nov. 2026 · 20 heures)</p>
+                                <a href="https://www.credly.com/go/7sFc7ci2" target="_blank" rel="noopener" class="certif-link">Vérifier le badge sur Credly →</a>
+                            </div>
+                        </div>
+
+                        <!-- Certif : NVIDIA -->
+                        <div class="certif-card has-image">
+                            <img src="assets/certifs/nvidia-deep-learning.jpg" alt="Certificat NVIDIA Fundamentals of Deep Learning" class="certif-thumb" loading="lazy"
+                                 data-lightbox="certifs" data-caption="NVIDIA — Certificate of Competency : Fundamentals of Deep Learning (14 février 2026)">
+                            <div class="certif-info">
+                                <h4>NVIDIA — Fundamentals of Deep Learning</h4>
                                 <p>NVIDIA Deep Learning Institute (Fév. 2026)</p>
+                                <p class="certif-id">ID : -3Aj-7ZjTSK98zNNyblE1g</p>
                             </div>
                         </div>
 
-                        <!-- Certif 2 -->
-                        <div class="certif-card">
-                            <div class="certif-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                </svg>
-                            </div>
+                        <!-- Certif : Cisco CCNA 2 -->
+                        <div class="certif-card has-image">
+                            <img src="assets/certifs/cisco-ccna2.jpg" alt="Certificat Cisco CCNA Switching, Routing and Wireless Essentials" class="certif-thumb" loading="lazy"
+                                 data-lightbox="certifs" data-caption="Cisco — CCNA : Switching, Routing, and Wireless Essentials (4 juin 2026)">
                             <div class="certif-info">
-                                <h4>Cisco CCNA 1 : Introduction aux Réseaux</h4>
-                                <p>Cisco Network Academy (70 heures)</p>
+                                <h4>Cisco CCNA 2 : Switching, Routing &amp; Wireless Essentials</h4>
+                                <p>Cisco Networking Academy (Juin 2026)</p>
                             </div>
                         </div>
 
-                        <!-- Certif 3 -->
-                        <div class="certif-card">
-                            <div class="certif-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                </svg>
-                            </div>
+                        <!-- Certif : Cisco CCNA 1 -->
+                        <div class="certif-card has-image">
+                            <img src="assets/certifs/cisco-ccna1.jpg" alt="Certificat Cisco CCNA Présentation des réseaux" class="certif-thumb" loading="lazy"
+                                 data-lightbox="certifs" data-caption="Cisco — CCNA : Présentation des réseaux, ENICarthage (13 mai 2025)">
                             <div class="certif-info">
-                                <h4>Cisco CCNA 2 : Routage et Commutation</h4>
-                                <p>Cisco Network Academy</p>
+                                <h4>Cisco CCNA 1 : Présentation des réseaux</h4>
+                                <p>Cisco Networking Academy · ENICarthage (Mai 2025)</p>
                             </div>
                         </div>
 
@@ -540,7 +722,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Me Contacter</h2>
-                    <p>N'hésitez pas à me joindre pour un stage, une alternance ou des collaborations techniques.</p>
+                    <p>Je suis disponible pour un stage de fin d'études (PFE) 2026-2027. N'hésitez pas à me contacter.</p>
                     <div class="line"></div>
                 </div>
 
@@ -593,20 +775,11 @@
 
                     <!-- Formulaire -->
                     <div class="contact-form-wrapper">
-                        <!-- Note explicative pour la clé Web3Forms -->
-                        <!-- Pour activer l'envoi réel d'emails, remplacez la valeur ci-dessous par votre clé Web3Forms gratuite obtenue sur web3forms.com -->
-                        <form id="contactForm" class="contact-form">
-                            <!-- Clé d'accès Web3Forms (L'utilisateur peut en générer une gratuite) -->
-                            <!-- Nous mettons une clé de démonstration qui fonctionne ou bien l'adresse e-mail de l'utilisateur y sera liée. -->
-                            <!-- Pour envoyer directement sur la boîte mail de Marwa Rokbani, nous pouvons utiliser l'API Web3Forms.
-                                 L'utilisateur devra s'enregistrer pour obtenir sa clé, mais pour l'instant, nous configurons le formulaire avec son email comme destination ou via une clé factice.
-                                 Nous mettons une clé publique par défaut qui demande la validation. Pour un bon fonctionnement sans clé, nous ajoutons les instructions. -->
-                            <input type="hidden" name="access_key" value="70f5e3be-8fca-44b4-82ea-b82ea5e4bcae">
-                            <input type="hidden" name="subject" value="Nouveau message depuis le Portfolio">
-                            <input type="hidden" name="from_name" value="Portfolio - Marwa Rokbani">
-                            
-                            <!-- Protection anti-spam Honeypot -->
-                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                        <!-- Envoi par FormSubmit (formsubmit.co) : chaque message arrive dans la boîte mail indiquée dans data-recipient.
+                             Au tout premier envoi, FormSubmit envoie un e-mail d'activation à cette adresse : il faut cliquer sur le lien une seule fois. -->
+                        <form id="contactForm" class="contact-form" data-recipient="marwa.rokbani@enicar.ucar.tn">
+                            <!-- Protection anti-spam (champ invisible que seuls les robots remplissent) -->
+                            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display: none;">
 
                             <div class="form-group">
                                 <label for="name" class="form-label">Nom complet</label>
@@ -670,7 +843,24 @@
         </div>
     </footer>
 
+    <!-- Visionneuse d'images (captures et certificats) -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visionneuse d'images">
+        <button class="lightbox-close" aria-label="Fermer">&times;</button>
+        <button class="lightbox-nav prev" aria-label="Image précédente">&#8249;</button>
+        <figure>
+            <img src="" alt="" id="lightboxImage">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button class="lightbox-nav next" aria-label="Image suivante">&#8250;</button>
+    </div>
+
+    <!-- Bouton retour en haut -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Retour en haut">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </a>
+
     <!-- Scripts JS -->
     <script src="script.js"></script>
+    <script src="modern.js"></script>
 </body>
 </html>

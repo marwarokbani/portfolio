@@ -1235,3 +1235,140 @@ footer {
         padding: 24px;
     }
 }
+
+/* --- Médias des projets, certificats et visionneuse (ajout nov. 2026) --- */
+.project-card.featured { border-color: rgba(139, 92, 246, 0.25); }
+@media (min-width: 900px) {
+    .project-card.featured { grid-column: span 2; }
+}
+.project-media {
+    position: relative;
+    margin: -30px -30px 20px;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #0b1120;
+    border-bottom: 1px solid var(--card-border);
+}
+.project-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    cursor: zoom-in;
+    transition: transform var(--transition-slow);
+}
+.project-card:hover .project-media img { transform: scale(1.03); }
+#projectIncidentPilot .project-media img { object-fit: contain; }
+.project-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--gradient-accent);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+.project-badge.in-progress { background: var(--accent); }
+.project-thumbs {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.project-thumbs img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 6px;
+    border: 1px solid var(--card-border);
+    cursor: zoom-in;
+    opacity: 0.75;
+    transition: var(--transition-fast);
+}
+.project-thumbs img:hover { opacity: 1; border-color: var(--card-hover-border); }
+@media (max-width: 600px) {
+    .project-thumbs { grid-template-columns: repeat(3, 1fr); }
+}
+
+.exp-link {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--secondary);
+}
+.exp-link:hover { color: #fff; }
+
+.certif-card.has-image { align-items: center; }
+.certif-thumb {
+    width: 96px;
+    height: 74px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--card-border);
+    flex-shrink: 0;
+    cursor: zoom-in;
+    transition: var(--transition-fast);
+}
+.certif-thumb:hover { border-color: var(--card-hover-border); transform: scale(1.04); }
+.certif-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--secondary);
+}
+.certif-link:hover { color: #fff; }
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 24px;
+    background: rgba(3, 7, 18, 0.92);
+    backdrop-filter: blur(6px);
+}
+.lightbox.open { display: flex; }
+.lightbox figure { margin: 0; max-width: min(1100px, 100%); text-align: center; }
+.lightbox img {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    background: #0b1120;
+}
+.lightbox figcaption { margin-top: 14px; color: var(--text-secondary); font-size: 0.95rem; }
+.lightbox-close, .lightbox-nav {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--card-border);
+    color: #fff;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: var(--transition-fast);
+}
+.lightbox-close { position: absolute; top: 20px; right: 24px; width: 44px; height: 44px; font-size: 1.8rem; line-height: 1; }
+.lightbox-nav { width: 48px; height: 48px; font-size: 2rem; line-height: 1; flex-shrink: 0; }
+.lightbox-close:hover, .lightbox-nav:hover { background: var(--primary); }
+.lightbox-nav[hidden] { visibility: hidden; display: block; }
+@media (max-width: 600px) {
+    .lightbox { padding: 12px; gap: 6px; }
+    .lightbox-nav { width: 38px; height: 38px; font-size: 1.5rem; }
+}
+body.overflow-hidden { overflow: hidden; }
+
+/* --- RIWA et détails des certificats --- */
+#projectRiwa .project-media { background: #ffffff; }
+#projectRiwa .project-media img { object-fit: contain; object-position: center; }
+.project-card-desc p { margin-bottom: 10px; }
+.project-features { list-style: none; margin: 4px 0 12px; padding: 0; }
+.project-features li { position: relative; padding-left: 18px; margin-bottom: 6px; font-size: 0.93rem; }
+.project-features li::before { content: '♥'; position: absolute; left: 0; color: var(--accent); font-size: 0.8rem; top: 2px; }
+.certif-info .certif-id { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; word-break: break-all; }
